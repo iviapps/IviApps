@@ -60,7 +60,7 @@ I design the architecture, write the code and understand complex flows end to en
 #### 📡 IoT & Edge
 
 ![IoT](https://img.shields.io/badge/IoT-00979D?style=for-the-badge&logoColor=white)
-![TCP/IP](https://img.shields.io/badge/TCP%E2%88%95IP-6C757D?style=for-the-badge)
+![TCP/IP](https://img.shields.io/badge/TCP--IP-6C757D?style=for-the-badge)
 ![UDP](https://img.shields.io/badge/UDP-6C757D?style=for-the-badge&logoColor=white)
 ![MQTT](https://img.shields.io/badge/MQTT-660066?style=for-the-badge&logo=mqtt&logoColor=white)
 ![Embedded Integration](https://img.shields.io/badge/Embedded_Integration-6C757D?style=for-the-badge&logoColor=white)
