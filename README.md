@@ -60,7 +60,7 @@ I design the architecture, write the code and understand complex flows end to en
 #### 📡 IoT & Edge
 
 ![IoT](https://img.shields.io/badge/IoT-00979D?style=for-the-badge&logoColor=white)
-![TCP/IP](https://img.shields.io/static/v1?label=&message=TCP%2FIP&color=6C757D&style=for-the-badge)
+![TCP/IP](https://img.shields.io/badge/TCP%E2%88%95IP-6C757D?style=for-the-badge)
 ![UDP](https://img.shields.io/badge/UDP-6C757D?style=for-the-badge&logoColor=white)
 ![MQTT](https://img.shields.io/badge/MQTT-660066?style=for-the-badge&logo=mqtt&logoColor=white)
 ![Embedded Integration](https://img.shields.io/badge/Embedded_Integration-6C757D?style=for-the-badge&logoColor=white)
@@ -71,7 +71,7 @@ I design the architecture, write the code and understand complex flows end to en
 
 #### 🏗️ Architecture & Patterns
 
-![Microservices](https://img.shields.io/badge/Microservices-FF6F00?style=for-the-badge&logo=microservices&logoColor=white)
+![Microservices](https://img.shields.io/badge/Microservices-FF6F00?style=for-the-badge)
 ![REST API](https://img.shields.io/badge/REST_API-009688?style=for-the-badge&logo=fastapi&logoColor=white)
 ![CQRS](https://img.shields.io/badge/CQRS-6C757D?style=for-the-badge&logoColor=white)
 ![Event Driven](https://img.shields.io/badge/Event_Driven-E91E63?style=for-the-badge&logoColor=white)
